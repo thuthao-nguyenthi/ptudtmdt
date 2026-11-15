@@ -1,0 +1,371 @@
+/* =========================================
+   1. BIẾN MÀU SẮC & THIẾT LẬP CƠ BẢN
+   ========================================= */
+:root {
+    --color-brand: #00a88f;
+    --color-brand-dark: #008773;
+    --color-sale: #d9232e;
+    --color-text-main: #1a1a1a;
+    --color-text-muted: #666666;
+    --color-bg-page: #ffffff;
+    --color-bg-card: #f5f5f5;
+    --color-border: #e5e7eb;
+    --radius-md: 10px;
+    --radius-sm: 4px;
+    --transition-base: 0.25s ease;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--color-bg-page);
+    color: var(--color-text-main);
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* =========================================
+   2. HEADER
+   ========================================= */
+.site-header {
+    border-bottom: 1px solid var(--color-border);
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+}
+
+.brand-logo {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--color-brand);
+    letter-spacing: -0.5px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    transition: color var(--transition-base);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-brand);
+}
+
+/* =========================================
+   3. KHU VỰC SẢN PHẨM & LƯỚI
+   ========================================= */
+.product-section {
+    padding: 32px 16px 64px;
+}
+
+.section-header {
+    margin-bottom: 24px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.section-subtitle {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+/* =========================================
+   4. THẺ SẢN PHẨM & LOGIC ĐỔI MÀU THUẦN CSS
+   ========================================= */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.color-radio {
+    display: none;
+}
+
+.product-media {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background-color: var(--color-bg-card);
+    overflow: hidden;
+}
+
+.product-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, transform 0.35s ease;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+.color-radio:nth-of-type(1):checked ~ .product-media .img-c1 {
+    opacity: 1;
+    visibility: visible;
+}
+.color-radio:nth-of-type(1):checked ~ .product-info .swatch-c1 {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+}
+
+.color-radio:nth-of-type(2):checked ~ .product-media .img-c2 {
+    opacity: 1;
+    visibility: visible;
+}
+.color-radio:nth-of-type(2):checked ~ .product-info .swatch-c2 {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+}
+
+.badge {
+    position: absolute;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: var(--radius-sm);
+    z-index: 2;
+}
+
+.badge--discount {
+    top: 8px;
+    left: 8px;
+    background-color: var(--color-sale);
+    color: #ffffff;
+}
+
+.badge--campaign {
+    bottom: 8px;
+    left: 8px;
+    background-color: #111111;
+    color: #ffffff;
+}
+
+.btn-wishlist {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    color: #888888;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: color var(--transition-base);
+}
+
+.btn-wishlist:hover {
+    color: var(--color-sale);
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 12px;
+}
+
+.color-swatches {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.swatch {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.swatch:hover {
+    transform: scale(1.15);
+}
+
+.product-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.product-title a:hover {
+    color: var(--color-brand);
+}
+
+.product-bottom {
+    margin-top: auto;
+}
+
+.product-price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+.price-sale {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-sale);
+}
+
+.price-original {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+}
+
+.product-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    margin-bottom: 12px;
+}
+
+.rating {
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+.rating::first-letter {
+    color: var(--color-brand);
+}
+
+.btn-add-cart {
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 12px;
+    background-color: var(--color-brand);
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transition-base);
+}
+
+.btn-add-cart:hover {
+    background-color: var(--color-brand-dark);
+}
+
+/* =========================================
+   5. RESPONSIVE CHO MOBILE NHỎ, TABLET & DESKTOP
+   ========================================= */
+@media (max-width: 480px) {
+    .header-inner {
+        height: auto;
+        flex-direction: column;
+        padding: 10px 0;
+        gap: 8px;
+    }
+
+    .product-price {
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .badge--campaign {
+        font-size: 0.65rem;
+        padding: 2px 6px;
+    }
+}
+
+@media (min-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+
+    .product-info {
+        padding: 14px;
+    }
+
+    .product-title {
+        font-size: 0.95rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px;
+    }
+}

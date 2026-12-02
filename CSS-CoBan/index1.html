@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio CSS cơ bản – Lab 04</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#exercise">Exercise</a>
+      <a href="#kien-thuc">Kiến thức đã học</a>
+      <a href="#tu-danh-gia">Tự đánh giá</a>
+    </nav>
+  </header>
+
+  <!-- ===== THÔNG TIN CÁ NHÂN ===== -->
+  <div class="hero">
+    <div class="hero-inner">
+      <!-- TODO: thay images/avatar.jpg bằng ảnh cá nhân của bạn -->
+      <img class="avatar" src="images/avatar.jpg" alt="Ảnh đại diện sinh viên">
+      <div>
+        <h1>Nguyễn Thị Thu Thảo</h1>
+        <p class="subtitle">Portfolio thực hành CSS cơ bản – Lab 04: Introduction to CSS</p>
+        <ul class="info-list">
+          <li><strong>Mã số sinh viên:</strong>88252020056</li>
+          <li><strong>Lớp học phần:</strong> 26C3INF50902701</li>
+          <li><strong>Học phần:</strong> Phát triển ứng dụng TMĐT – UEH</li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/thuthao-nguyenthi/ptudtmdt" target="_blank" rel="noopener">github.com/thuthao-nguyenthi</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ===== GIỚI THIỆU BÀI THỰC HÀNH ===== -->
+    <section id="gioi-thieu">
+      <h2>Giới thiệu bài thực hành</h2>
+      <div class="card">
+        <p>
+          Mục tiêu của Lab 04 là làm quen với CSS – ngôn ngữ quyết định giao diện của một trang web.
+          Trong bài này mình thực hành thêm style bằng ba cách (inline, embedded, external), dùng các bộ chọn
+          (element, class, id, attribute, pseudo-class, contextual), tìm hiểu cascade và specificity,
+          vận dụng box model, rồi định dạng nền, font chữ và đoạn văn.
+        </p>
+        <p style="margin-top:12px">
+          HTML chỉ chứa nội dung, còn CSS quyết định nội dung đó được trình bày như thế nào: màu sắc, khoảng cách,
+          bố cục và độ dễ đọc. Một giao diện được định dạng tốt giúp người dùng tìm thông tin nhanh hơn, thao tác
+          thuận tiện hơn và có trải nghiệm tốt hơn trên cả máy tính lẫn điện thoại – điều đặc biệt quan trọng với
+          website thương mại điện tử.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== DANH SÁCH EXERCISE ===== -->
+    <section id="exercise">
+      <h2>Danh sách Exercise</h2>
+      <div class="group-grid">
+
+        <article class="group-card">
+          <h3>Exercise 4.1 – 4.3</h3>
+          <p>Adding Styles, Embedded Style Sheets, External Style Sheets</p>
+          <div class="btn-list">
+            <a class="btn" href="Lab04/lab04-exercise01.html">4.1</a>
+            <a class="btn" href="Lab04/lab04-exercise02.html">4.2</a>
+            <a class="btn" href="Lab04/lab04-exercise03.html">4.3</a>
+          </div>
+        </article>
+
+        <article class="group-card">
+          <h3>Exercise 4.4 – 4.7</h3>
+          <p>CSS Selectors: element, class, id, attribute, pseudo-class, contextual</p>
+          <div class="btn-list">
+            <a class="btn" href="Lab04/lab04-exercise04.html">4.4</a>
+            <a class="btn" href="Lab04/lab04-exercise05.html">4.5</a>
+            <a class="btn" href="Lab04/lab04-exercise06.html">4.6</a>
+            <a class="btn" href="Lab04/lab04-exercise07.html">4.7</a>
+          </div>
+        </article>
+
+        <article class="group-card">
+          <h3>Exercise 4.8 – 4.10</h3>
+          <p>CSS Cascade, Box Model, Background Style</p>
+          <div class="btn-list">
+            <a class="btn" href="Lab04/lab04-exercise08.html">4.8</a>
+            <a class="btn" href="Lab04/lab04-exercise09.html">4.9</a>
+            <a class="btn" href="Lab04/lab04-exercise10.html">4.10</a>
+          </div>
+        </article>
+
+        <article class="group-card">
+          <h3>Exercise 4.11 – 4.13</h3>
+          <p>CSS Font Sizes, CSS Fonts, CSS Paragraphs</p>
+          <div class="btn-list">
+            <a class="btn" href="Lab04/lab04-exercise11.html">4.11</a>
+            <a class="btn" href="Lab04/lab04-exercise12.html">4.12</a>
+            <a class="btn" href="Lab04/lab04-exercise13.html">4.13</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== KIẾN THỨC ĐÃ HỌC ===== -->
+    <section id="kien-thuc">
+      <h2>Những kiến thức và kỹ năng đã học được</h2>
+      <div class="knowledge-grid">
+
+        <div class="knowledge-item">
+          <h3>Ba cách thêm CSS</h3>
+          <p>Inline viết ngay trong thẻ, phù hợp sửa nhanh một phần tử; embedded đặt trong thẻ <code>&lt;style&gt;</code> cho một trang;
+             external là file <code>.css</code> riêng nối bằng <code>&lt;link&gt;</code>, dùng chung cho nhiều trang nên dễ bảo trì nhất.</p>
+        </div>
+
+        <div class="knowledge-item">
+          <h3>Các bộ chọn (selectors)</h3>
+          <p>Chọn theo tên thẻ, <code>.class</code>, <code>#id</code>, thuộc tính, trạng thái như <code>:hover</code>,
+             và theo quan hệ cha – con – anh em để định dạng đúng đối tượng mà không phải thêm class thừa.</p>
+        </div>
+
+        <div class="knowledge-item">
+          <h3>Cascade và specificity</h3>
+          <p>Khi nhiều quy tắc cùng tác động lên một phần tử, trình duyệt xét nguồn, độ cụ thể của bộ chọn và thứ tự
+             xuất hiện để chọn quy tắc thắng. Hiểu điều này giúp mình biết vì sao một style không có tác dụng.</p>
+        </div>
+
+        <div class="knowledge-item">
+          <h3>Box Model</h3>
+          <p>Mỗi phần tử là một chiếc hộp gồm content, padding, border và margin. Nắm được bốn lớp này mình kiểm soát
+             được kích thước thật của phần tử và khoảng cách giữa các thành phần.</p>
+        </div>
+
+        <div class="knowledge-item">
+          <h3>Màu sắc, nền và sprite</h3>
+          <p>Đặt màu chữ, màu nền, ảnh nền, lặp ảnh và vị trí nền. Kỹ thuật sprite gom nhiều biểu tượng vào một ảnh
+             rồi dùng <code>background-position</code> để hiển thị đúng phần cần dùng.</p>
+        </div>
+
+        <div class="knowledge-item">
+          <h3>Font và đoạn văn</h3>
+          <p>Chọn font, đặt cỡ chữ bằng px, rem và đơn vị tương đối; chỉnh căn lề, thụt đầu dòng, giãn dòng, giãn chữ
+             và đổ bóng để văn bản dễ đọc hơn.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== TỰ ĐÁNH GIÁ ===== -->
+    <section id="tu-danh-gia">
+      <h2>Tự đánh giá sau khi hoàn thành</h2>
+      <div class="card review">
+        <!-- TODO: nên chỉnh lại theo cảm nhận thật của bạn (Exercise khó/hữu ích nhất...) -->
+        <p>
+          Qua Lab 04, mình hiểu rõ hơn cách CSS biến một trang HTML thô thành giao diện có bố cục và màu sắc nhất quán.
+          Những kiến thức quan trọng nhất là selector, cascade cùng specificity và box model. Exercise 4.8 (CSS Cascade)
+          là bài khó nhất vì phải xác định quy tắc nào được ưu tiên khi nhiều quy tắc xung đột, còn Exercise 4.9 hữu ích
+          nhất vì margin, border, padding xuất hiện ở mọi thành phần giao diện.
+        </p>
+        <p>
+          Với website thương mại điện tử, mình có thể dùng CSS để thiết kế thẻ sản phẩm, nút mua hàng, menu điều hướng có
+          trạng thái hover, khu vực đánh giá và trang chi tiết sản phẩm với khoảng cách, đường viền, kiểu chữ thống nhất,
+          giúp khách hàng dễ đọc và dễ mua hơn. Mình cần luyện thêm Flexbox, Grid và thiết kế responsive cho điện thoại.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 [HỌ VÀ TÊN] – [MSSV] – Phát triển ứng dụng TMĐT, UEH</p>
+  </footer>
+
+</body>
+</html>

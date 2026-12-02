@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f7f9;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.profile-header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #fff;
+    padding: 40px 0;
+    margin-bottom: 30px;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+}
+
+.profile-info h1 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.profile-info p {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.btn-github {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #ed8030;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.btn-github:hover {
+    background-color: #d66d20;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    color: #1e3c72;
+    border-bottom: 2px solid #e1e8ed;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.exercise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.exercise-group {
+    background-color: #f9fbfd;
+    padding: 15px;
+    border: 1px solid #e1e8ed;
+    border-radius: 6px;
+}
+
+.exercise-group h3 {
+    font-size: 1.05rem;
+    color: #2a5298;
+    margin-bottom: 10px;
+}
+
+.exercise-group ul, .knowledge-list {
+    padding-left: 20px;
+}
+
+.exercise-group li, .knowledge-list li {
+    margin-bottom: 8px;
+}
+
+.exercise-group a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.exercise-group a:hover {
+    text-decoration: underline;
+    color: #ed8030;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 0.9rem;
+}

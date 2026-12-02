@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Lab 04 - CSS Cơ Bản</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="profile-header">
+        <div class="container profile-container">
+            <!-- Thay đường dẫn ảnh đại diện của cậu vào src -->
+            <img src="Lab04/images/central-park.jpg" alt="Ảnh đại diện" class="avatar">
+            <div class="profile-info">
+                <h1>Nguyễn Thị Thu Thảo</h1>
+                <p><strong>MSSV:</strong> 88252020056 | <strong>Lớp học phần:</strong> 26C3INF50902701 </p>
+                <p><strong>Môn học:</strong> Phát triển ứng dụng Thương mại điện tử - UEH</p>
+                <a href="https://github.com/thuthao-nguyenthi/ptudtmdt" target="_blank" class="btn-github">Xem GitHub Repository</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>1. Giới thiệu về bài thực hành Lab 04</h2>
+            <p>Bài thực hành Lab 04 tập trung làm chủ nền tảng của <strong>CSS (Cascading Style Sheets)</strong> — ngôn ngữ quyết định diện mạo, màu sắc, bố cục và trải nghiệm thị giác của một trang web. Thông qua 13 bài tập từ cơ bản đến nâng cao, mục tiêu của bài thực hành là tách biệt hoàn toàn phần nội dung (HTML) khỏi phần trình bày (CSS), giúp website chuyên nghiệp, dễ bảo trì và thân thiện với người dùng.</p>
+        </section>
+
+        <section class="card">
+            <h2>2. Danh sách bài tập thực hành (Lab 04)</h2>
+            <div class="exercise-grid">
+                <div class="exercise-group">
+                    <h3>Nhóm 1: Cách nhúng CSS (4.1 – 4.3)</h3>
+                    <ul>
+                        <li><a href="Lab04/lab04-exercise01.html" target="_blank">Exercise 4.1: Adding Styles (Inline CSS)</a></li>
+                        <li><a href="Lab04/lab04-exercise02.html" target="_blank">Exercise 4.2: Embedded Style Sheets</a></li>
+                        <li><a href="Lab04/lab04-exercise03.html" target="_blank">Exercise 4.3: External Style Sheets</a></li>
+                    </ul>
+                </div>
+
+                <div class="exercise-group">
+                    <h3>Nhóm 2: Bộ chọn CSS Selectors (4.4 – 4.7)</h3>
+                    <ul>
+                        <li><a href="Lab04/lab04-exercise04.html" target="_blank">Exercise 4.4: Element, Class & ID Selectors</a></li>
+                        <li><a href="Lab04/lab04-exercise05.html" target="_blank">Exercise 4.5: Attribute Selectors</a></li>
+                        <li><a href="Lab04/lab04-exercise06.html" target="_blank">Exercise 4.6: Pseudo Selectors & Lists</a></li>
+                        <li><a href="Lab04/lab04-exercise07.html" target="_blank">Exercise 4.7: Contextual Selectors</a></li>
+                    </ul>
+                </div>
+
+                <div class="exercise-group">
+                    <h3>Nhóm 3: Cascade, Box Model & Nền (4.8 – 4.10)</h3>
+                    <ul>
+                        <li><a href="Lab04/lab04-exercise08.html" target="_blank">Exercise 4.8: CSS Cascade & Specificity</a></li>
+                        <li><a href="Lab04/lab04-exercise09.html" target="_blank">Exercise 4.9: Borders, Margins & Padding</a></li>
+                        <li><a href="Lab04/lab04-exercise10.html" target="_blank">Exercise 4.10: Background Style & Sprites</a></li>
+                    </ul>
+                </div>
+
+                <div class="exercise-group">
+                    <h3>Nhóm 4: Kiểu chữ & Đoạn văn (4.11 – 4.13)</h3>
+                    <ul>
+                        <li><a href="Lab04/lab04-exercise11.html" target="_blank">Exercise 4.11: CSS Font Sizes (px & rem)</a></li>
+                        <li><a href="Lab04/lab04-exercise12.html" target="_blank">Exercise 4.12: CSS Fonts (Google Fonts)</a></li>
+                        <li><a href="Lab04/lab04-exercise13.html" target="_blank">Exercise 4.13: CSS Paragraphs</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>3. Kiến thức và kỹ năng đã học được</h2>
+            <ul class="knowledge-list">
+                <li><strong>Ba phương thức áp dụng CSS:</strong> Nắm vững cách dùng Inline style cho từng thẻ lẻ, Embedded style cho một trang đơn và External style sheet để dùng chung giao diện cho toàn bộ website.</li>
+                <li><strong>Hệ thống bộ chọn (Selectors):</strong> Thành thạo việc nhắm mục tiêu chính xác vào phần tử qua tên thẻ, Class (<code>.</code>), ID (<code>#</code>), thuộc tính (<code>[title^=...]</code>), trạng thái di chuột (<code>:hover</code>) và quan hệ cha-con, anh em (<code>&gt;</code>, <code>+</code>, <code>~</code>).</li>
+                <li><strong>Nguyên lý Cascade & Độ đặc hiệu (Specificity):</strong> Hiểu cách trình duyệt giải quyết xung đột quy tắc dựa trên thứ tự ưu tiên: Inline &gt; ID &gt; Class &gt; Element &gt; Kế thừa.</li>
+                <li><strong>CSS Box Model & CSS Reset:</strong> Biết cách xóa khoảng cách mặc định của trình duyệt và kiểm soát không gian hiển thị bằng <code>margin</code>, <code>border</code>, <code>padding</code>, cũng như xử lý hiện tượng gộp lề dọc.</li>
+                <li><strong>Kỹ thuật tối ưu nền & Kiểu chữ:</strong> Biết cách cắt icon từ ảnh tổng hợp (CSS Sprites) bằng <code>background-position</code>, thiết lập cỡ chữ linh hoạt với <code>rem</code>, nhúng Google Fonts và căn chỉnh đoạn văn chuẩn thẩm mỹ.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>4. Tự đánh giá và liên hệ Thương mại điện tử</h2>
+            <p>Qua việc hoàn thành 13 bài tập của Lab 04, tôi đã nắm vững cách kiểm soát bố cục bằng CSS Box Model, các bộ chọn ngữ cảnh và quy tắc ưu tiên Cascade. Trong đó, kỹ thuật CSS Sprites ở Exercise 4.10 và cách phân cấp độ ưu tiên ở Exercise 4.8 mang lại nhiều giá trị thực tiễn nhất, dù ban đầu việc tính toán tọa độ âm cho <code>background-position</code> đòi hỏi sự tỉ mỉ cao. Những kỹ thuật này có thể ứng dụng trực tiếp để xây dựng giao diện website thương mại điện tử: dùng Box Model và <code>:hover</code> để thiết kế thẻ sản phẩm (product card) nổi bật, tạo nút "Thêm vào giỏ hàng" bắt mắt, định dạng thanh menu điều hướng ngang gọn gàng và tối ưu tốc độ tải trang bằng cách gom các icon giỏ hàng, tìm kiếm, đánh giá sao vào một tệp Sprite duy nhất. Thời gian tới, tôi cần rèn luyện thêm kỹ năng thiết kế bố cục linh hoạt (Flexbox/Grid) để trang web hiển thị tối ưu trên mọi kích thước màn hình điện thoại.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 [Họ và Tên của cậu] - Thực hành Phát triển ứng dụng Thương mại điện tử (UEH)</p>
+    </footer>
+</body>
+</html>

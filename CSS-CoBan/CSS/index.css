@@ -1,0 +1,170 @@
+/* Trang chủ CSS-CoBan - Portfolio Lab 04 */
+:root {
+  --primary: #0b6b5d;
+  --primary-dark: #084c43;
+  --accent: #f4a300;
+  --bg: #f5f7f6;
+  --card: #ffffff;
+  --text: #1f2a28;
+  --muted: #5d6b68;
+  --radius: 14px;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+a { color: var(--primary); }
+
+/* ---------- Header / nav ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--primary-dark);
+}
+.site-header nav {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px 16px;
+}
+.site-header a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+.site-header a:hover { background: rgba(255, 255, 255, 0.18); }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  padding: 56px 16px;
+}
+.hero-inner {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+.avatar {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--accent);
+  background: #fff;
+  flex-shrink: 0;
+}
+.hero h1 { font-size: 2.1rem; margin-bottom: 6px; }
+.hero .subtitle { opacity: 0.9; margin-bottom: 16px; }
+.info-list { list-style: none; }
+.info-list li { margin: 4px 0; }
+.info-list strong { color: var(--accent); display: inline-block; min-width: 130px; }
+.info-list a { color: #fff; }
+
+/* ---------- Sections ---------- */
+main { max-width: 1050px; margin: 0 auto; padding: 0 16px 48px; }
+section { margin-top: 44px; }
+section > h2 {
+  font-size: 1.6rem;
+  color: var(--primary-dark);
+  border-left: 6px solid var(--accent);
+  padding-left: 12px;
+  margin-bottom: 16px;
+}
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+/* ---------- Exercise groups ---------- */
+.group-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 20px;
+}
+.group-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 5px solid var(--primary);
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.group-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+.group-card h3 { color: var(--primary-dark); margin-bottom: 4px; }
+.group-card p { color: var(--muted); font-size: 0.93rem; margin-bottom: 12px; }
+.btn-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn {
+  display: inline-block;
+  padding: 7px 13px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: background 0.2s, transform 0.1s;
+}
+.btn:hover { background: var(--accent); color: #222; }
+.btn:active { transform: scale(0.96); }
+
+/* ---------- Knowledge ---------- */
+.knowledge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+.knowledge-item {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 18px 20px;
+}
+.knowledge-item h3 { color: var(--primary); font-size: 1.05rem; margin-bottom: 6px; }
+.knowledge-item p { font-size: 0.95rem; }
+
+code {
+  background: #e8f0ee;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* ---------- Self-review ---------- */
+.review p { margin-bottom: 12px; text-align: justify; }
+
+/* ---------- Footer ---------- */
+footer {
+  background: var(--primary-dark);
+  color: #cfe3df;
+  text-align: center;
+  padding: 18px 16px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 680px) {
+  .hero-inner { flex-direction: column; text-align: center; }
+  .info-list strong { display: block; min-width: 0; }
+  .hero h1 { font-size: 1.6rem; }
+  .review p { text-align: left; }
+}

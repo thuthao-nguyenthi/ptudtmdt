@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Labs - HỌ TÊN</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= 3.1 THÔNG TIN CÁ NHÂN ================= -->
+  <header class="hero">
+    <div class="container">
+      <img class="avatar" src="images/avatar.jpg" alt="Ảnh đại diện">
+      <div>
+        <h1>Nguyễn Thị Thu Thảo</h1>
+        <p><strong>MSSV:</strong> 88252020056 </p>
+        <p><strong>Lớp học phần:</strong> 26C3INF50902701</p>
+        <p>Học phần: Phát triển ứng dụng TMĐT - JavaScript</p>
+        <a class="btn-github" href="https://github.com/thuthao-nguyenthi" target="_blank" rel="noopener">GitHub của tôi</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ================= 3.2 GIỚI THIỆU ================= -->
+    <section id="about">
+      <h2>Giới thiệu về bài thực hành</h2>
+      <div class="reflection">
+
+        <p>Trang này tổng hợp ba bài thực hành JavaScript của học phần:
+          Lab 08 về nền tảng ngôn ngữ, 
+          Lab 09 về DOM và sự kiện, 
+          Lab 10 về thư viện jQuery. 
+          JavaScript giúp website phản hồi thao tác của người dùng, 
+          kiểm tra dữ liệu nhập vào và cập nhật nội dung mà không cần tải lại trang. 
+          Đây là nền tảng quan trọng để xây dựng các website thương mại điện tử có trải nghiệm mượt mà.</p>
+      </div>
+    </section>
+
+    <!-- ================= 3.3 LIÊN KẾT CÁC LAB ================= -->
+    <section id="labs">
+      <h2>Danh sách bài Lab</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Lab 08</span>
+          <h3>JavaScript 1: Language Foundations</h3>
+          <p>Cú pháp, biến, hàm, mảng, đối tượng, Console.</p>
+          <a class="btn" href="Lab08/index.html">Xem Lab 08</a>
+        </div>
+        <div class="card">
+          <span class="tag">Lab 09</span>
+          <h3>JavaScript 2: DOM and Events</h3>
+          <p>Truy xuất DOM, xử lý sự kiện, kiểm tra form.</p>
+          <a class="btn" href="Lab09/index.html">Xem Lab 09</a>
+        </div>
+        <div class="card">
+          <span class="tag">Lab 10</span>
+          <h3>JavaScript 3: jQuery</h3>
+          <p>Selectors, sự kiện, animation, GET request.</p>
+          <a class="btn" href="Lab10/index.html">Xem Lab 10</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3.4 KIẾN THỨC ĐÃ HỌC ================= -->
+    <section id="learned">
+      <h2>Kiến thức và kỹ năng đã học được</h2>
+      <!-- TODO: viết lại BẰNG LỜI CỦA BẠN, mỗi Lab 3-5 ý, đừng chép nguyên đề.
+           Nên kèm ví dụ nhỏ (vd: "dùng addEventListener để bắt sự kiện click của nút Thêm vào giỏ"). -->
+      <div class="acc-item open">
+        <button class="acc-title">Lab 08 - Language Foundations</button>
+        <div class="acc-body">
+          <ul>
+            <li>Biết nhúng JavaScript vào trang (trong thẻ head, file ngoài, thẻ noscript) và dùng Console để xem lỗi, ví dụ lỗi gõ sai document.</li>
+            <li>Hiểu kiểu dữ liệu và sự khác nhau giữa == và ===, ví dụ so sánh String object với chuỗi thường.</li>
+            <li>Làm việc với mảng, hàm, phạm vi biến (biến cục bộ và toàn cục), hàm ẩn danh và hàm lồng nhau.</li>
+            <li>Tạo đối tượng bằng object literal và hàm khởi tạo, rồi duyệt mảng các đối tượng để hiển thị danh sách quốc gia.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-title">Lab 09 - DOM and Events</button>
+        <div class="acc-body">
+          <ul>
+            <li>Chọn phần tử bằng getElementById, getElementsByClassName, querySelector và querySelectorAll.</li>
+            <li>Duyệt cây DOM bằng childNodes, nextSibling, parentNode và phân biệt text node với phần tử.</li>
+            <li>Tạo, thêm, xóa phần tử bằng createElement, appendChild, removeChild.</li>
+            <liv>Kiểm tra form để trống và chặn gửi form bằng preventDefault.</liv>
+          </ul>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-title">Lab 10 - jQuery</button>
+        <div class="acc-body">
+          <ul>
+            <li>Nạp jQuery từ CDN kèm bản dự phòng và dùng bộ chọn như $("#id"), $(".class"), :password, :nth-child.</li>
+            <li>Gắn sự kiện bằng click, on, off và đọc tọa độ chuột để hiển thị thông báo.</li>
+            <li>Chèn phần tử bằng after, before, append, prepend; tạo hiệu ứng fade, slide và animate.</li>
+            <li>Gửi GET request bằng $.get, xử lý kết quả với done, fail, always và hiển thị biểu tượng đang tải.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3.5 TỰ ĐÁNH GIÁ ================= -->
+    <section id="reflection">
+      <h2>Tự đánh giá sau khi hoàn thành <small id="word-count"></small></h2>
+      <div class="reflection">
+        <!-- TODO: TỰ VIẾT 100-150 từ, trả lời đủ 4 ý:
+             1) Kiến thức, kỹ thuật quan trọng đã học
+             2) Lab nào hữu ích hoặc khó nhất, vì sao
+             3) Áp dụng vào website TMĐT thế nào (kiểm tra form đăng ký, giỏ hàng, cập nhật sản phẩm, hiệu ứng...)
+             4) Kỹ năng cần cải thiện tiếp
+             Số từ sẽ tự hiện bên cạnh tiêu đề để bạn kiểm tra. -->
+        <p id="reflection-text">Qua ba bài Lab, mình hiểu rõ hơn cách JavaScript giúp trang web tương tác với người dùng. 
+          Lab 08 giúp mình nắm biến, hàm, mảng và đối tượng. 
+          Lab 09 dạy cách chọn phần tử bằng DOM, bắt sự kiện và kiểm tra form. 
+          Lab 10 dùng jQuery để viết code ngắn hơn và lấy dữ liệu bằng GET request. 
+          Mình thấy Lab 09 hữu ích nhất vì website nào cũng cần xử lý sự kiện và form, 
+          còn phần khó nhất là gỡ lỗi vì chỉ một lỗi nhỏ về tên biến hay dấu ngoặc cũng làm trang ngừng chạy. 
+          Với website thương mại điện tử, mình có thể áp dụng để kiểm tra form đăng ký, 
+          cập nhật tổng tiền giỏ hàng và tạo hiệu ứng xem nhanh ảnh sản phẩm. Mình cần luyện thêm kỹ năng gỡ lỗi và tổ chức code gọn gàng.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 HỌ TÊN - MSSV. Hôm nay: <span id="today"></span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
